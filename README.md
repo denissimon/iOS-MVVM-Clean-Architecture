@@ -7,13 +7,15 @@ Example iOS app designed using MVVM-C and Clean Architecture. Uses Swift Concurr
 
 The app retrieves images for any search query or tag via the Flickr API. It has three modules: ImageSearch, ImageDetails, HotTags.
 
-<table> 
-  <tr>
-    <td><img src="Screenshots/1_iOS-MVVM-Clean-Architecture.png" width="252"></td>
-    <td><img src="Screenshots/2_iOS-MVVM-Clean-Architecture.png" width="252"></td>
-    <td><img src="Screenshots/3_iOS-MVVM-Clean-Architecture.png" width="252"></td>
-  </tr>
-</table>
+<div align="center">
+  <table> 
+    <tr>
+      <td><img src="Screenshots/1_iOS-MVVM-Clean-Architecture.png" width="252"></td>
+      <td><img src="Screenshots/2_iOS-MVVM-Clean-Architecture.png" width="252"></td>
+      <td><img src="Screenshots/3_iOS-MVVM-Clean-Architecture.png" width="252"></td>
+    </tr>
+  </table>
+</div>
 
 ### Architecture concepts used here
 
@@ -59,6 +61,10 @@ The app retrieves images for any search query or tag via the Flickr API. It has 
 [SwiftUIViewLink]: https://github.com/denissimon/iOS-MVVM-Clean-Architecture/blob/master/ImageSearch/Presentation/ImagesFeature/HotTags/View/SwiftUI/HotTagsView.swift
 
 ### Main layers
+
+<p align="center">
+  <img src="Docs/Architecture-diagram.png" alt="Architecture diagram" />
+</p>
 
 **Presentation (MVVM)**: _coordinators_, _UI elements_, _SwiftUI views_, _UIKit storyboards_, _ViewControllers_, _ViewModels_
 
